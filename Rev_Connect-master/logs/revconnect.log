@@ -1,0 +1,12 @@
+2026-02-07 14:12:10 INFO  [UserDAO] - User search completed for keyword: test
+2026-02-07 14:12:10 INFO  [UserDAO] - User inserted: login_user_1770453730419
+2026-02-07 14:12:10 INFO  [UserDAO] - Login successful for user: login_user_1770453730419
+2026-02-07 14:12:10 INFO  [UserDAO] - User inserted: test_user_1770453730619
+2026-02-07 14:12:10 INFO  [UserDAO] - User inserted: reset_user_1770453730710
+2026-02-07 14:12:10 INFO  [UserDAO] - Password reset for user: reset_user_1770453730710
+2026-02-07 14:16:32 INFO  [UserDAO] - User search completed for keyword: test
+2026-02-07 14:16:32 INFO  [UserDAO] - User inserted: login_user_1770453992448
+2026-02-07 14:16:32 INFO  [UserDAO] - Login successful for user: login_user_1770453992448
+2026-02-07 14:16:32 INFO  [UserDAO] - User inserted: test_user_1770453992616
+2026-02-07 14:16:32 INFO  [UserDAO] - User inserted: reset_user_1770453992702
+2026-02-07 14:16:32 INFO  [UserDAO] - Password reset for user: reset_user_1770453992702
